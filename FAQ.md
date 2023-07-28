@@ -2,30 +2,30 @@
 
 Stwórz nową klase w pakiecie **commands** i następnie nazwijcie ją jak chcecie następnie skopiujcie kod klasy TestCommand i wklejcie go do nowej klasy następnie zmien w tej linijce TestCommand na nazwe waszej klasy (linijka 11):
 
-_public class TestCommand implements CommandExecutor {_
+public class TestCommand implements CommandExecutor {
 
 i tak samo zrób z tą linijką (linijka 16):
 
-_   public TestCommand(JavaPlugin plugin, FileConfiguration config) {_
+   public TestCommand(JavaPlugin plugin, FileConfiguration config) {
 
 i teraz w linijce tej linijce (linijka 19):
 
-_        plugin.getCommand("testkomenda").setExecutor(this);_
+        plugin.getCommand("testkomenda").setExecutor(this);
 
 zmiencie testkomenda na komende w która ma być zarejstrowana (np. pomoc) bez /
 
 jesli komenda ma mieć uprawnienie to zmien w tej linijce (linijka 31) testpermisja na twoje uprawnienie np. twojplugin.pomoc a jeśli nie chcesz aby komenda wyamgała uprawnienia to usun całą linijke od 31 do 34:
 
-_        if(!player.hasPermission("testpermisja")) {_
-            _player.sendMessage(ChatHelper.colored("&cNie posiadasz wymaganych permisji!"));_
-            _return false;_
-        _}_
+        if(!player.hasPermission("testpermisja")) {
+            player.sendMessage(ChatHelper.colored("&cNie posiadasz wymaganych permisji!"));
+            return false;
+        }
 
 i tam gdzie jest skomentowane:
         // Kod komendy
 tam masz zacząć pisać kod komendy i ważne aby zostawić na końcu:
 
-_        return true;_
+        return true;
 
 następnie aby komenda działała należy ją dodać do plugin.yml który znajduje się w resources w taki sposob:
 commands:
