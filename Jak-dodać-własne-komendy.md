@@ -73,4 +73,4 @@ new TestCommand(this, getConfig()
 ```
 i zmieniasz TestCommand na nazwe klasy gdzie jest komenda
 
-## to tyle! komenda zostala dodana
+**To tyle! komenda zostala dodana**
